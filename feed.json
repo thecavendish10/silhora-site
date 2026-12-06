@@ -1,12 +1,131 @@
 {
-  "featured": { "templateID": "holidayGlow", "title": "Holiday Glow" },
-  "new": ["holidayGlow", "holidayParty", "cozySelfie", "newYear"],
+  "featured": {
+    "templateID": "holidayGlow",
+    "title": "Holiday Glow",
+    "titles": {
+      "en": "Holiday Glow",
+      "de": "Festtags-Glow",
+      "es": "Brillo festivo",
+      "fr": "Éclat des fêtes",
+      "hi": "हॉलिडे ग्लो",
+      "id": "Kilau Liburan",
+      "it": "Luce delle feste",
+      "ja": "ホリデーグロウ",
+      "ko": "홀리데이 글로우",
+      "nl": "Feestglans",
+      "pl": "Świąteczny blask",
+      "pt-BR": "Brilho de festas",
+      "ru": "Праздничное сияние",
+      "th": "ประกายเทศกาล",
+      "vi": "Rạng rỡ mùa lễ",
+      "zh-Hans": "节日光彩",
+      "tr": "Yılbaşı Işıltısı"
+    }
+  },
+  "new": [
+    "holidayGlow",
+    "holidayParty",
+    "cozySelfie",
+    "newYear"
+  ],
   "templates": [
-    { "id": "holidayGlow", "title": "Holiday Glow", "category": "season", "pro": false, "base": "glow",
-      "steps": ["enhance", "adjust:shine:0.35", "adjust:evenTone:0.3", "preset:warm", "brightEyes"] },
-    { "id": "holidayParty", "title": "Holiday Party", "category": "occasion", "pro": true, "base": "night",
-      "steps": ["enhance", "look:night", "adjust:flyaways:0.4", "brightEyes"] },
-    { "id": "cozySelfie", "title": "Cozy Selfie", "category": "occasion", "pro": false, "base": "selfie",
-      "steps": ["enhance", "look:natural", "adjust:warmth:0.15", "adjust:backgroundBlur:0.35", "smileLines"] }
+    {
+      "id": "holidayGlow",
+      "title": "Holiday Glow",
+      "category": "season",
+      "pro": false,
+      "base": "glow",
+      "steps": [
+        "enhance",
+        "adjust:shine:0.35",
+        "adjust:evenTone:0.3",
+        "preset:warm",
+        "brightEyes"
+      ],
+      "titles": {
+        "en": "Holiday Glow",
+        "de": "Festtags-Glow",
+        "es": "Brillo festivo",
+        "fr": "Éclat des fêtes",
+        "hi": "हॉलिडे ग्लो",
+        "id": "Kilau Liburan",
+        "it": "Luce delle feste",
+        "ja": "ホリデーグロウ",
+        "ko": "홀리데이 글로우",
+        "nl": "Feestglans",
+        "pl": "Świąteczny blask",
+        "pt-BR": "Brilho de festas",
+        "ru": "Праздничное сияние",
+        "th": "ประกายเทศกาล",
+        "vi": "Rạng rỡ mùa lễ",
+        "zh-Hans": "节日光彩",
+        "tr": "Yılbaşı Işıltısı"
+      }
+    },
+    {
+      "id": "holidayParty",
+      "title": "Holiday Party",
+      "category": "occasion",
+      "pro": true,
+      "base": "night",
+      "steps": [
+        "enhance",
+        "look:night",
+        "adjust:flyaways:0.4",
+        "brightEyes"
+      ],
+      "titles": {
+        "en": "Holiday Party",
+        "de": "Festtagsparty",
+        "es": "Fiesta navideña",
+        "fr": "Fête de fin d’année",
+        "hi": "हॉलिडे पार्टी",
+        "id": "Pesta Liburan",
+        "it": "Festa delle feste",
+        "ja": "ホリデーパーティー",
+        "ko": "홀리데이 파티",
+        "nl": "Feestdagenfeest",
+        "pl": "Świąteczna impreza",
+        "pt-BR": "Festa de fim de ano",
+        "ru": "Праздничная вечеринка",
+        "th": "ปาร์ตี้เทศกาล",
+        "vi": "Tiệc mùa lễ",
+        "zh-Hans": "节日派对",
+        "tr": "Yılbaşı Partisi"
+      }
+    },
+    {
+      "id": "cozySelfie",
+      "title": "Cozy Selfie",
+      "category": "occasion",
+      "pro": false,
+      "base": "selfie",
+      "steps": [
+        "enhance",
+        "look:natural",
+        "adjust:warmth:0.15",
+        "adjust:backgroundBlur:0.35",
+        "smileLines"
+      ],
+      "titles": {
+        "en": "Cozy Selfie",
+        "de": "Gemütliches Selfie",
+        "es": "Selfie acogedor",
+        "fr": "Selfie cocooning",
+        "hi": "कोज़ी सेल्फ़ी",
+        "id": "Swafoto Hangat",
+        "it": "Selfie accogliente",
+        "ja": "ほっこり自撮り",
+        "ko": "포근한 셀카",
+        "nl": "Knus selfie",
+        "pl": "Przytulne selfie",
+        "pt-BR": "Selfie aconchegante",
+        "ru": "Уютное селфи",
+        "th": "เซลฟี่อบอุ่น",
+        "vi": "Selfie ấm áp",
+        "zh-Hans": "温馨自拍",
+        "tr": "Sıcacık Selfie"
+      }
+    }
   ]
 }
