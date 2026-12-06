@@ -1,5 +1,12 @@
 {
-  "featured": { "templateID": "glass", "title": "Glass Skin" },
-  "new": ["glass", "cateye", "wedding", "newYear"],
-  "templates": []
+  "featured": { "templateID": "holidayGlow", "title": "Holiday Glow" },
+  "new": ["holidayGlow", "holidayParty", "cozySelfie", "newYear"],
+  "templates": [
+    { "id": "holidayGlow", "title": "Holiday Glow", "category": "season", "pro": false, "base": "glow",
+      "steps": ["enhance", "adjust:shine:0.35", "adjust:evenTone:0.3", "preset:warm", "brightEyes"] },
+    { "id": "holidayParty", "title": "Holiday Party", "category": "occasion", "pro": true, "base": "night",
+      "steps": ["enhance", "look:night", "adjust:flyaways:0.4", "brightEyes"] },
+    { "id": "cozySelfie", "title": "Cozy Selfie", "category": "occasion", "pro": false, "base": "selfie",
+      "steps": ["enhance", "look:natural", "adjust:warmth:0.15", "adjust:backgroundBlur:0.35", "smileLines"] }
+  ]
 }
