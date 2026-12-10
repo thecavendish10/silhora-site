@@ -22,6 +22,9 @@
 <h2>2b. Content updates</h2>
 <p>To show new templates, the app may download one public file (a list of featured looks) from our website. This request contains no photo, no identifier and no personal data, and nothing is uploaded.</p>
 
+<h2>2c. Invite codes</h2>
+<p><strong>From version 1.3</strong> the app has an optional invite code. To make it work, the app signs in to Google Firebase anonymously; this creates a random user ID that is not linked to your name, email, Apple ID or photos. Stored in Google Cloud Firestore: your 6-character invite code and that random ID, and, if you enter a friend's code, a record that this random ID used that code (with the time). This is used only to count invites and unlock the invite reward (24 hours of Pro for every 10 friends who enter your code). Nobody can see who used their code; they only see the number. If you want this data deleted, write to us with your invite code.</p>
+
 <h2>3. Purchases</h2>
 <p>Subscriptions and the lifetime purchase are processed by Apple through the App Store. We never see your name, email or payment details. Apple only tells the app whether Silhora Pro is active. From version 1.1 the app also shares purchase status (which plan, when it started or renews) with RevenueCat, a subscription analytics service, together with a random app-generated identifier, so we can see subscription statistics. RevenueCat's handling is described in its <a href="https://www.revenuecat.com/privacy">privacy policy</a>. Apple's handling of this data is described in Apple's privacy policy.</p>
 
